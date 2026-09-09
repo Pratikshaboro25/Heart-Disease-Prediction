@@ -28,10 +28,9 @@ A Random Forest classifier is used to predict heart disease presence. The model 
 The project includes an analysis of the potential business impact in the Indian healthcare context, estimating cost savings and preventable cases through early detection.
 
 ## Contact Me 📬  
-- Name: Rishita 🌸  
-- [LinkedIn](https://www.linkedin.com/in/rishita-prajapati-5b843b255?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) 🔗  
-- [Instagram](https://www.instagram.com/_pavitra_rishta?igsh=NmI2bmQ0bmJzNWdp&utm_source=qr) 📸  
+- Name: Pratiksha Boro
+- [LinkedIn](https://www.linkedin.com/in/pratiksha-boro-8a175424b/)
 
 ---
 
-Made with ❤️ by Rishita 💫
+Made with ❤️ by Pratiksha Boro
